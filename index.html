@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portifólio Guilherme Benjamim</title>
+<meta name="claude:search" content="Portifólio virtual de um arquiteto e urbanista, em página única. A capa mostra croquis lado a lado que revelam a foto do projeto sob o cursor; cada projeto abre em tela cheia com plantas, cortes e imagens ampliáveis por zoom e arraste. Traz também perfil, experiência filtrável por software e contato. Visual escuro em marrom e greige, com tipografia leve em minúsculas.">
+<meta name="description" content="Portifólio de Guilherme Benjamim, arquiteto e urbanista em Goiânia, GO: cinco projetos com plantas, cortes e imagens ampliáveis, perfil e experiência.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Guilherme Benjamim — Portifólio de arquitetura">
+<meta property="og:description" content="Arquiteto e urbanista em Goiânia, GO. Cinco projetos, perfil e experiência.">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#241C17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Guilherme Benjamim, início">Guilherme Benjamim</a>
+  <nav aria-label="Seções">
+    <a href="#projetos" data-sec="projetos">Projetos</a>
+    <a href="#perfil" data-sec="perfil">Perfil</a>
+    <a href="#experiencia" data-sec="experiencia">Experiência</a>
+    <a href="#contato" data-sec="contato">Contato</a>
+  </nav>
+  <span class="prog" id="prog" aria-hidden="true"></span>
+</header>
+
+<main id="main">
+  <section class="hero" id="inicio" aria-label="Abertura">
+    <div class="hero-head">
+      <div>
+        <p class="label">Arquitetura e urbanismo · 2026</p>
+        <h1>porti<br>fólio</h1>
+      </div>
+      <div class="hero-meta">
+        <p class="hero-name">Guilherme Benjamim</p>
+        <p>Arquiteto e Urbanista — Goiânia, GO</p>
+        <p class="hero-hint">Passe o cursor sobre um croqui para ver o projeto. Clique para abrir.</p>
+      </div>
+    </div>
+    <div class="panes" id="panes"></div>
+    <p class="hero-count"><b>05</b> projetos, 2022 — 2026</p>
+  </section>
+
+  <section class="idx" id="projetos" aria-labelledby="idx-t">
+    <div class="wrap">
+      <div class="sec-head"><p class="label">Projetos</p><h2 id="idx-t">cinco projetos</h2></div>
+      <div class="rows" id="rows"></div>
+    </div>
+    <img class="peek" id="peek" alt="" aria-hidden="true">
+  </section>
+
+  <section class="perfil" id="perfil" aria-labelledby="pf-t">
+    <div class="wrap pf-grid">
+      <figure class="pf-photo"><img src="retrato.jpg" alt="Retrato de Guilherme Benjamim" loading="lazy" width="800" height="1350"></figure>
+      <div class="pf-body">
+        <p class="label">Perfil</p>
+        <h2 id="pf-t">arquiteto e urbanista</h2>
+        <p class="lead">Arquiteto e Urbanista, com mais de cinco anos de experiência em projetos arquitetônicos e modelagem BIM. Atuação em todas as etapas de projeto, do estudo preliminar ao executivo, com domínio de Revit. Foco em precisão técnica, funcionalidade e qualidade estética, integrando viabilidade construtiva, sensibilidade espacial e atenção aos detalhes.</p>
+        <p class="note">Experiência de arquitetura em lojas da marca TXC, em Barra do Garças, Londrina e no Pará, durante a atuação na Carto Arquitetura.</p>
+        <div class="pf-cols">
+          <div class="edu"><p class="label">Formação</p><p class="edu-y">2014 — 2021</p><p class="edu-n">PUC Goiás</p><p>Arquitetura e Urbanismo</p></div>
+          <div class="stats" id="stats"></div>
+        </div>
+        <div class="soft">
+          <div class="soft-head"><p class="label">Softwares</p><p class="soft-tip" id="softtip">Clique em um software para ver onde foi usado.</p></div>
+          <div class="bars" id="bars"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="expsec" id="experiencia" aria-labelledby="ex-t">
+    <div class="wrap">
+      <div class="sec-head"><p class="label">Experiência profissional</p><h2 id="ex-t">trajetória</h2></div>
+      <div class="filter" id="filter" hidden><span id="filtertxt"></span><button type="button" id="filterclr">Limpar filtro</button></div>
+      <div class="jobs" id="jobs"></div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato" aria-labelledby="ct-t">
+    <div class="wrap ct-grid">
+      <div>
+        <p class="label">Obrigado</p>
+        <h2 id="ct-t">vamos<br>conversar.</h2>
+      </div>
+      <div class="ct-list">
+        <div class="ct-row"><span class="label">E-mail</span><span class="ct-val" id="mail">benjamimarquiteto@gmail.com</span><button type="button" id="copy">Copiar</button></div>
+        <div class="ct-row"><span class="label">Local</span><span class="ct-val">Goiânia, GO — Brasil</span></div>
+        <div class="ct-row"><span class="label">Portifólio</span><span class="ct-val">Versão em PDF sob solicitação</span></div>
+      </div>
+    </div>
+    <p class="foot wrap">Guilherme Benjamim — Portifólio 2026</p>
+  </section>
+</main>
+
+<div class="proj" id="proj" role="dialog" aria-modal="true" aria-label="Projeto" hidden></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagem ampliada" hidden>
+  <div class="lb-bar">
+    <p class="lb-cap" id="lbcap"></p>
+    <div class="lb-tools">
+      <span class="lb-count" id="lbcount"></span>
+      <button type="button" id="lbout" aria-label="Diminuir zoom">−</button>
+      <button type="button" id="lbin" aria-label="Aumentar zoom">+</button>
+      <button type="button" id="lbfit" aria-label="Ajustar à tela">Ajustar</button>
+      <button type="button" id="lbx" aria-label="Fechar">Fechar</button>
+    </div>
+  </div>
+  <div class="lb-stage" id="lbstage"><img id="lbimg" alt="" draggable="false"></div>
+  <button type="button" class="lb-nav prev" id="lbprev" aria-label="Imagem anterior">‹</button>
+  <button type="button" class="lb-nav next" id="lbnext" aria-label="Próxima imagem">›</button>
+  <p class="lb-help">Role para dar zoom · arraste para mover · duplo clique alterna o zoom · setas trocam de imagem</p>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
