@@ -171,10 +171,10 @@ h3{font-size:clamp(22px,2.2vw,30px);font-weight:500;letter-spacing:-.015em;line-
 .pj-cover img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
 .pj-cover:hover img{transform:scale(1.03)}
 .pj-nums{background:var(--c);color:var(--cream);padding:clamp(28px,4vw,48px) var(--gut)}
-.pj-nums ul{list-style:none;width:min(1400px,100%);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.pj-nums b{font-family:var(--f-d);font-weight:300;font-size:clamp(34px,4.6vw,68px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.pj-nums ul{list-style:none;width:min(1400px,100%);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.pj-nums b{font-family:var(--f-d);font-weight:300;font-size:clamp(30px,3.4vw,52px);white-space:nowrap;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .pj-nums b small{font-size:.42em;letter-spacing:0;margin-left:4px;font-weight:400}
-.pj-nums span{display:block;font-size:14px;opacity:.88;margin-top:8px}
+.pj-nums li>span{display:block;font-size:14px;opacity:.88;margin-top:8px}
 .pj-sec{padding:clamp(56px,8vw,112px) var(--gut)}
 .pj-sec>.in{width:min(1400px,100%);margin-inline:auto}
 .pj-sec.alt{background:var(--sand)}
