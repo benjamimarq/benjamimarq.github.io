@@ -75,16 +75,23 @@ function T(k){var v=UI[LANG][k];return v===undefined?k:v}
 /* bandeiras desenhadas em SVG */
 function flagBR(){return '<svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" fill="#009C3B"/><path d="M14 2.2 25.6 10 14 17.8 2.4 10z" fill="#FFDF00"/><circle cx="14" cy="10" r="4.4" fill="#002776"/><path d="M9.8 8.8Q14 7.6 18.2 11.2" stroke="#fff" stroke-width=".9" fill="none"/></svg>'}
 function flagUS(){
-  var s='<svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><rect width="28" height="20" fill="#B22234"/>',h=20/13,i,j;
+  var s='<svg viewBox="0 0 28 20" width="28" height="20" aria-hidden="true"><defs><clipPath id="fcU"><path d="M0 0H28L0 20z"/></clipPath><clipPath id="fcK"><path d="M28 0V20H0z"/></clipPath></defs>',h=20/13,i,j;
+  s+='<g clip-path="url(#fcU)"><rect width="28" height="20" fill="#B22234"/>';
   for(i=0;i<6;i++)s+='<rect y="'+((2*i+1)*h).toFixed(3)+'" width="28" height="'+h.toFixed(3)+'" fill="#fff"/>';
   s+='<rect width="11.4" height="'+(7*h).toFixed(3)+'" fill="#3C3B6E"/>';
   for(i=0;i<4;i++)for(j=0;j<5;j++)s+='<circle cx="'+(1.3+j*2.2).toFixed(2)+'" cy="'+(1.2+i*1.9).toFixed(2)+'" r=".42" fill="#fff"/>';
+  s+='</g><g clip-path="url(#fcK)"><rect width="28" height="20" fill="#012169"/>'+
+   '<path d="M0 0L28 20M28 0L0 20" stroke="#fff" stroke-width="3.6"/>'+
+   '<path d="M0 0L28 20M28 0L0 20" stroke="#C8102E" stroke-width="1.2"/>'+
+   '<path d="M14 0V20M0 10H28" stroke="#fff" stroke-width="6"/>'+
+   '<path d="M14 0V20M0 10H28" stroke="#C8102E" stroke-width="3.4"/></g>'+
+   '<path d="M28 0L0 20" stroke="#fff" stroke-width=".9"/>';
   return s+'</svg>';
 }
 function langSwitch(){
   return '<span class="lang" role="group" aria-label="Idioma / Language">'+
    '<button type="button" data-lang="pt" aria-pressed="'+(LANG==='pt')+'" aria-label="Português (Brasil)" title="Português">'+flagBR()+'</button>'+
-   '<button type="button" data-lang="en" aria-pressed="'+(LANG==='en')+'" aria-label="English" title="English">'+flagUS()+'</button></span>';
+   '<button type="button" data-lang="en" aria-pressed="'+(LANG==='en')+'" aria-label="English (US / UK)" title="English (US / UK)">'+flagUS()+'</button></span>';
 }
 
 /* textos estáticos do HTML */
