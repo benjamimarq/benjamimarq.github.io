@@ -374,7 +374,6 @@ addEventListener('keydown',function(e){
 function setLang(l,first){
   if(l!=='pt'&&l!=='en')l='pt';
   LANG=l;D=l==='en'&&window.DATA_EN?window.DATA_EN:window.DATA;P=D.projects;H=D.heroes;
-  try{localStorage.setItem('lang',l)}catch(e){}
   if(L.open)closeLb();
   applyStatic();buildHome(first);
   if(!proj.hidden&&curP>=0){var st=proj.scrollTop;render(curP);proj.scrollTop=st;document.title=T('projtitle')+P[curP].n+' · Guilherme Benjamim'}
@@ -383,8 +382,6 @@ function setLang(l,first){
 }
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-lang]');if(b)setLang(b.dataset.lang)});
 
-var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
-var nav=(navigator.language||'pt').toLowerCase();
-setLang(saved||(nav.indexOf('pt')===0?'pt':'en'),true);
+setLang('pt',true);
 onScroll();route();
 })();
